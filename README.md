@@ -2,18 +2,19 @@
 
 ### AI Engineer
 
-I am an AI Engineer with experience in **Machine Learning, Data Science, and AI-driven application development**. Focused on building practical, data-driven solutions, from predictive modeling and intelligent systems to computer vision and robotics simulations.
+I am an AI Engineer with experience in **Machine Learning, Data Science, and AI-driven application development**. I enjoy building practical AI solutions, from predictive models and intelligent applications to computer vision systems.
 
-Currently expanding my expertise in **Computer Vision, Robotics, and intelligent autonomous systems**, with a strong interest in bridging AI research and real-world engineering applications.
+Currently expanding my expertise in **Computer Vision, Robotics, and intelligent autonomous systems**, with a particular interest in combining AI-based perception with reliable decision-making for real-world applications.
 
 ---
 
 ## About Me
 
-- 🤖 Working on AI-powered applications and intelligent systems
-- 🧠 Interested in machine learning, LLMs, and computer vision
-- 🦾 Exploring robotics through C++ and simulation projects
+- 🤖 Building AI-powered applications and intelligent systems
+- 🧠 Interested in Machine Learning, LLMs, and Computer Vision
+- 🦾 Exploring robotics, perception systems, and C++ development
 - 📊 Experienced in predictive modeling and data analysis
+- 🔬 Interested in making AI systems more reliable through software engineering and decision-making mechanisms
 
 ## Tech Stack
 
@@ -21,7 +22,7 @@ Currently expanding my expertise in **Computer Vision, Robotics, and intelligent
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="35" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="35" alt="C++" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="35" alt="C++" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="35" alt="SQL" />
 </p>
 
@@ -57,23 +58,23 @@ Currently expanding my expertise in **Computer Vision, Robotics, and intelligent
 
 ## Featured Projects
 
-### 🤖 [AI Robotics & Computer Vision Simulation](https://github.com/defneacer/AI_Simulation_Robotics)
+### 🦾 [Video-Based Environment Inspection](https://github.com/defneacer/Video-Based_Environment_Inspection)
 
-**C++ · Python · OpenCV · Computer Vision**
+**Python · C++17 · YOLO11 · OpenCV · Computer Vision**
 
-A robotics simulation project combining robot movement, environment mapping, and computer vision. The project explores object detection, color recognition, spatial positioning, and distance estimation to help a simulated robot interpret its surroundings.
+A computer vision project combining YOLO11 object detection with a C++ decision-making engine. Python handles visual perception, while C++ evaluates detection results to reduce the impact of false positives and inconsistent predictions across video frames. The project explores more reliable perception and decision-making for robotics applications.
 
 ### 📊 [Credit Score Classification](https://github.com/defneacer/Credit_Score_Classification_Project)
 
 **Python · Machine Learning · Classification**
 
-A machine learning project focused on credit score classification. Explores data-driven classification techniques to analyze financial features and predict credit score categories.
+A machine learning project focused on credit score classification, exploring data-driven techniques to analyze financial features and predict credit score categories.
 
 ### 🌦️ [Delhi Weather Forecasting](https://github.com/defneacer/Delhi_Weather_Forecast_Project)
 
 **Python · Data Analysis · Forecasting**
 
-A weather forecasting project focused on analyzing weather data and exploring patterns to predict future weather conditions.
+A weather forecasting project focused on analyzing historical weather data, identifying patterns, and predicting future weather conditions.
 
 ## GitHub Stats
 
