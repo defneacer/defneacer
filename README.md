@@ -70,7 +70,7 @@ A computer vision project combining YOLO11 object detection with a C++ decision-
 
 A machine learning project focused on credit score classification, exploring data-driven techniques to analyze financial features and predict credit score categories.
 
-### 🌦️ [Delhi Weather Forecasting](https://github.com/defneacer/Delhi_Weather_Forecast_Project)
+### 🌦️ [Weather Forecasting](https://github.com/defneacer/Delhi_Weather_Forecast_Project)
 
 **Python · Data Analysis · Forecasting**
 
